@@ -754,7 +754,12 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	}
 </style>
 <style>
-  :root { --ink:#1d2433; --muted:#5b6475; --bg:#f6f4ef; --card:#fff; --line:#e3ded3; --by:#d2691e; --mn:#2f6fb5; --done:#1f9d4c; }
+  :root { --ink:#1d2433; --muted:#5b6475; --bg:#f6f4ef; --card:#fff; --line:#e3ded3; --by:#d2691e; --mn:#2f6fb5; --bk:#8e2c48; --done:#1f9d4c; }
+  .item.book { border-left-color: var(--bk); }
+  .book .badge, .badge.book { background:var(--bk); }
+  .pin.book { background:var(--bk); display:flex; align-items:center; justify-content:center; }
+  .pin.book span { transform: rotate(45deg); color:#fff; font-size:10px; font-weight:700; line-height:1; }
+  .legend .l-bk::before { background:var(--bk); }
   * { box-sizing: border-box; }
   html, body { margin:0; height:100%; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--ink); background:var(--bg); }
   .app { display:grid; grid-template-columns: 420px 1fr; grid-template-rows: auto 1fr; height:100vh; }
@@ -838,7 +843,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
       <h1>Карта печатей</h1>
       <p>Пашпарт вандроўніка · данные с vander.by · нажмите на адрес — откроется маршрут в Яндекс Навигаторе</p>
     </div>
-    <div class="legend"><span class="l-by">Беларусь</span><span class="l-mn">Минск</span><span class="l-done">Был здесь</span></div>
+    <div class="legend"><span class="l-by">Беларусь</span><span class="l-mn">Минск</span><span class="l-bk">Места из книги</span><span class="l-done">Был здесь</span></div>
     <div class="progress" id="progress"></div>
   </header>
   <aside class="side">
@@ -848,6 +853,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
         <button data-f="all" class="active">Все</button>
         <button data-f="by">Беларусь</button>
         <button data-f="minsk">Минск</button>
+        <button data-f="book">Места</button>
       </div>
       <div class="tabs">
         <button data-v="any" class="active">Все точки</button>
@@ -2058,6 +2064,526 @@ svg.leaflet-image-layer.leaflet-interactive path {
     <div class="meta">🕒 Пн-Пт 8:00-22:00, Сб-Вс 9:00-22:00<br>☎ <a href="tel:+375295047436">+375295047436</a></div>
     
     <a class="altweb" href="https://yandex.by/maps/?rtext=~53.914802,27.563583&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it149">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="149"> Был здесь</label>
+    <p class="name" data-i="149">1. Минск<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.904&amp;lon_to=27.55642" onclick="openRoute(event, 53.904, 27.55642)" title="Проложить маршрут в Яндекс Навигаторе">Минск, Верхний город, пл. Свободы</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.904,27.55642&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it150">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="150"> Был здесь</label>
+    <p class="name" data-i="150">2. Борисов<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.224067&amp;lon_to=28.511785" onclick="openRoute(event, 54.224067, 28.511785)" title="Проложить маршрут в Яндекс Навигаторе">Борисов, центр города</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.224067,28.511785&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it151">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="151"> Был здесь</label>
+    <p class="name" data-i="151">3. Несвижский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.22279&amp;lon_to=26.691811" onclick="openRoute(event, 53.22279, 26.691811)" title="Проложить маршрут в Яндекс Навигаторе">Несвиж, Несвижский замок</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.22279,26.691811&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it152">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="152"> Был здесь</label>
+    <p class="name" data-i="152">4. Будслав. Костёл Успения Пресвятой Девы Марии<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.787018&amp;lon_to=27.451144" onclick="openRoute(event, 54.787018, 27.451144)" title="Проложить маршрут в Яндекс Навигаторе">аг. Будслав, ул. Красная Площадь, 8</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.787018,27.451144&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it153">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="153"> Был здесь</label>
+    <p class="name" data-i="153">5. Ивенец. Костёл Св. Михаила Архангела<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.891109&amp;lon_to=26.737349" onclick="openRoute(event, 53.891109, 26.737349)" title="Проложить маршрут в Яндекс Навигаторе">г.п. Ивенец, ул. Пушкина</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.891109,26.737349&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it154">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="154"> Был здесь</label>
+    <p class="name" data-i="154">6. Мядель. Костёл Божьей Матери Шкаплерной<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.870753&amp;lon_to=26.92999" onclick="openRoute(event, 54.870753, 26.92999)" title="Проложить маршрут в Яндекс Навигаторе">Мядель</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.870753,26.92999&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it155">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="155"> Был здесь</label>
+    <p class="name" data-i="155">7. Вялое. Усадьба Тышкевичей<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.975596&amp;lon_to=26.68907" onclick="openRoute(event, 53.975596, 26.68907)" title="Проложить маршрут в Яндекс Навигаторе">д. Вялое, Воложинский р-н</a>
+    <div class="venue">Минская область</div>
+    
+    <div class="note">Печать ставят в Воложине — см. «Вялое» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.975596,26.68907&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it156">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="156"> Был здесь</label>
+    <p class="name" data-i="156">8. Прилуки. Дворец Гуттен-Чапских<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.793823&amp;lon_to=27.454811" onclick="openRoute(event, 53.793823, 27.454811)" title="Проложить маршрут в Яндекс Навигаторе">аг. Прилуки, Минский р-н</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.793823,27.454811&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it157">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="157"> Был здесь</label>
+    <p class="name" data-i="157">9. Десятники. Кладбище солдат Первой мировой войны<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.16853&amp;lon_to=26.142876" onclick="openRoute(event, 54.16853, 26.142876)" title="Проложить маршрут в Яндекс Навигаторе">д. Десятники, Воложинский р-н</a>
+    <div class="venue">Минская область</div>
+    
+    <div class="note">Печать ставят в Воложине — см. «Десятники» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.16853,26.142876&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it158">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="158"> Был здесь</label>
+    <p class="name" data-i="158">10. Озеро Нарочь<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.91027&amp;lon_to=26.70691" onclick="openRoute(event, 54.91027, 26.70691)" title="Проложить маршрут в Яндекс Навигаторе">к.п. Нарочь, Мядельский р-н</a>
+    <div class="venue">Минская область</div>
+    
+    <div class="note">Печать ставят в Мяделе — см. «Озеро Нарочь» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.91027,26.70691&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it159">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="159"> Был здесь</label>
+    <p class="name" data-i="159">11. Мемориальный комплекс «Хатынь»<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.334567&amp;lon_to=27.944151" onclick="openRoute(event, 54.334567, 27.944151)" title="Проложить маршрут в Яндекс Навигаторе">Логойский р-н, Хатынь</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.334567,27.944151&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it160">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="160"> Был здесь</label>
+    <p class="name" data-i="160">12. Мемориальный комплекс «Курган Славы»<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.018931&amp;lon_to=27.89819" onclick="openRoute(event, 54.018931, 27.89819)" title="Проложить маршрут в Яндекс Навигаторе">Смолевичский р-н, трасса Р53</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.018931,27.89819&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it161">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="161"> Был здесь</label>
+    <p class="name" data-i="161">13. Минский укреплённый район (Линия Сталина)<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.059381&amp;lon_to=27.293435" onclick="openRoute(event, 54.059381, 27.293435)" title="Проложить маршрут в Яндекс Навигаторе">Минский р-н, около Заславля, трасса Р28</a>
+    <div class="venue">Минская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.059381,27.293435&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it162">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="162"> Был здесь</label>
+    <p class="name" data-i="162">14. Брест<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.082657&amp;lon_to=23.655446" onclick="openRoute(event, 52.082657, 23.655446)" title="Проложить маршрут в Яндекс Навигаторе">Брест, Брестская крепость</a>
+    <div class="venue">Брестская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.082657,23.655446&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it163">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="163"> Был здесь</label>
+    <p class="name" data-i="163">15. Барановичи<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.132973&amp;lon_to=26.017888" onclick="openRoute(event, 53.132973, 26.017888)" title="Проложить маршрут в Яндекс Навигаторе">Барановичи, пл. Ленина</a>
+    <div class="venue">Брестская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.132973,26.017888&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it164">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="164"> Был здесь</label>
+    <p class="name" data-i="164">16. Пинск<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.111058&amp;lon_to=26.10391" onclick="openRoute(event, 52.111058, 26.10391)" title="Проложить маршрут в Яндекс Навигаторе">Пинск, пл. Ленина</a>
+    <div class="venue">Брестская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.111058,26.10391&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it165">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="165"> Был здесь</label>
+    <p class="name" data-i="165">17. Ружанский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.860661&amp;lon_to=24.895943" onclick="openRoute(event, 52.860661, 24.895943)" title="Проложить маршрут в Яндекс Навигаторе">Ружаны, ул. Урбановича, 15А</a>
+    <div class="venue">Брестская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.860661,24.895943&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it166">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="166"> Был здесь</label>
+    <p class="name" data-i="166">18. Коссовский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.76552&amp;lon_to=25.121764" onclick="openRoute(event, 52.76552, 25.121764)" title="Проложить маршрут в Яндекс Навигаторе">Ивацевичский р-н, у г. Коссово</a>
+    <div class="venue">Брестская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.76552,25.121764&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it167">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="167"> Был здесь</label>
+    <p class="name" data-i="167">19. Каменец<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.404765&amp;lon_to=23.819459" onclick="openRoute(event, 52.404765, 23.819459)" title="Проложить маршрут в Яндекс Навигаторе">Каменец, Белая вежа</a>
+    <div class="venue">Брестская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.404765,23.819459&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it168">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="168"> Был здесь</label>
+    <p class="name" data-i="168">20. Закозель. Часовня-усыпальница Оржешко<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.130072&amp;lon_to=25.00295" onclick="openRoute(event, 52.130072, 25.00295)" title="Проложить маршрут в Яндекс Навигаторе">д. Закозель, Дрогичинский р-н</a>
+    <div class="venue">Брестская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.130072,25.00295&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it169">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="169"> Был здесь</label>
+    <p class="name" data-i="169">21. Национальный парк «Беловежская пуща»<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.559854&amp;lon_to=23.798043" onclick="openRoute(event, 52.559854, 23.798043)" title="Проложить маршрут в Яндекс Навигаторе">аг. Каменюки, Каменецкий р-н</a>
+    <div class="venue">Брестская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.559854,23.798043&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it170">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="170"> Был здесь</label>
+    <p class="name" data-i="170">22. Гранитный карьер<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.224241&amp;lon_to=27.426868" onclick="openRoute(event, 52.224241, 27.426868)" title="Проложить маршрут в Яндекс Навигаторе">Микашевичи, Лунинецкий р-н</a>
+    <div class="venue">Брестская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.224241,27.426868&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it171">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="171"> Был здесь</label>
+    <p class="name" data-i="171">23. Павлиново. Усадьба Бохвицев<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.02724&amp;lon_to=25.819606" onclick="openRoute(event, 53.02724, 25.819606)" title="Проложить маршрут в Яндекс Навигаторе">д. Павлиново, Барановичский р-н</a>
+    <div class="venue">Брестская область</div>
+    
+    <div class="note">Печать ставят в Барановичах — см. «Павлиново» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.02724,25.819606&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it172">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="172"> Был здесь</label>
+    <p class="name" data-i="172">24. Витебск<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.195241&amp;lon_to=30.205609" onclick="openRoute(event, 55.195241, 30.205609)" title="Проложить маршрут в Яндекс Навигаторе">Витебск, ул. Суворова</a>
+    <div class="venue">Витебская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.195241,30.205609&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it173">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="173"> Был здесь</label>
+    <p class="name" data-i="173">25. Орша<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.50922&amp;lon_to=30.427178" onclick="openRoute(event, 54.50922, 30.427178)" title="Проложить маршрут в Яндекс Навигаторе">Орша, ул. Ленина</a>
+    <div class="venue">Витебская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.50922,30.427178&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it174">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="174"> Был здесь</label>
+    <p class="name" data-i="174">26. Смолянский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.59928&amp;lon_to=30.061729" onclick="openRoute(event, 54.59928, 30.061729)" title="Проложить маршрут в Яндекс Навигаторе">аг. Смольяны, Оршанский р-н</a>
+    <div class="venue">Витебская область</div>
+    
+    <div class="note">Печать ставят в Орше — см. «Смолянский замок» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.59928,30.061729&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it175">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="175"> Был здесь</label>
+    <p class="name" data-i="175">27. Мосар. Костёл Св. Анны<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.227242&amp;lon_to=27.46579" onclick="openRoute(event, 55.227242, 27.46579)" title="Проложить маршрут в Яндекс Навигаторе">аг. Мосар, Глубокский р-н</a>
+    <div class="venue">Витебская область</div>
+    
+    <div class="note">Печать ставят в Глубоком — см. «Мосар» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.227242,27.46579&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it176">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="176"> Был здесь</label>
+    <p class="name" data-i="176">28. Поставы. Костёл Св. Антония Падуанского<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.112922&amp;lon_to=26.83992" onclick="openRoute(event, 55.112922, 26.83992)" title="Проложить маршрут в Яндекс Навигаторе">Поставы</a>
+    <div class="venue">Витебская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.112922,26.83992&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it177">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="177"> Был здесь</label>
+    <p class="name" data-i="177">29. Видзы. Костёл Св. Троицы<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.396187&amp;lon_to=26.627637" onclick="openRoute(event, 55.396187, 26.627637)" title="Проложить маршрут в Яндекс Навигаторе">г.п. Видзы, Браславский р-н</a>
+    <div class="venue">Витебская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.396187,26.627637&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it178">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="178"> Был здесь</label>
+    <p class="name" data-i="178">30. Лучай. Костёл Св. Тадеуша<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.090215&amp;lon_to=27.11701" onclick="openRoute(event, 55.090215, 27.11701)" title="Проложить маршрут в Яндекс Навигаторе">д. Лучай, Поставский р-н</a>
+    <div class="venue">Витебская область</div>
+    
+    <div class="note">Печать ставят в Поставах — см. «Лучай» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.090215,27.11701&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it179">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="179"> Был здесь</label>
+    <p class="name" data-i="179">31. Германовичи. Костёл Преображения Господня<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.410867&amp;lon_to=27.72793" onclick="openRoute(event, 55.410867, 27.72793)" title="Проложить маршрут в Яндекс Навигаторе">аг. Германовичи, Шарковщинский р-н</a>
+    <div class="venue">Витебская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.410867,27.72793&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it180">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="180"> Был здесь</label>
+    <p class="name" data-i="180">32. Полоцк. Софийский собор<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.486254&amp;lon_to=28.758585" onclick="openRoute(event, 55.486254, 28.758585)" title="Проложить маршрут в Яндекс Навигаторе">Полоцк, Замковая ул., 1</a>
+    <div class="venue">Витебская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.486254,28.758585&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it181">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="181"> Был здесь</label>
+    <p class="name" data-i="181">33. Глубокое. Собор Рождества Пресвятой Богородицы<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.139235&amp;lon_to=27.684579" onclick="openRoute(event, 55.139235, 27.684579)" title="Проложить маршрут в Яндекс Навигаторе">Глубокое</a>
+    <div class="venue">Витебская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.139235,27.684579&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it182">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="182"> Был здесь</label>
+    <p class="name" data-i="182">34. Сарья. Церковь Успения Пресвятой Богородицы<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.911049&amp;lon_to=27.883465" onclick="openRoute(event, 55.911049, 27.883465)" title="Проложить маршрут в Яндекс Навигаторе">аг. Сарья, Верхнедвинский р-н</a>
+    <div class="venue">Витебская область</div>
+    
+    <div class="note">Печать ставят в Верхнедвинске — см. «Сарья» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.911049,27.883465&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it183">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="183"> Был здесь</label>
+    <p class="name" data-i="183">35. Национальный парк «Браславские озёра»<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.639796&amp;lon_to=27.032993" onclick="openRoute(event, 55.639796, 27.032993)" title="Проложить маршрут в Яндекс Навигаторе">Браслав</a>
+    <div class="venue">Витебская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.639796,27.032993&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it184">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="184"> Был здесь</label>
+    <p class="name" data-i="184">36. Ландшафтный заказник «Ельня»<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.559556&amp;lon_to=27.758334" onclick="openRoute(event, 55.559556, 27.758334)" title="Проложить маршрут в Яндекс Навигаторе">Миорский р-н, экотропа «Озеравки — Ельня»</a>
+    <div class="venue">Витебская область</div>
+    
+    <div class="note">Печать — в Миорах или на кассе экотропы, см. «Ельня» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.559556,27.758334&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it185">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="185"> Был здесь</label>
+    <p class="name" data-i="185">37. Березинский биосферный заповедник<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.747434&amp;lon_to=28.310667" onclick="openRoute(event, 54.747434, 28.310667)" title="Проложить маршрут в Яндекс Навигаторе">д. Домжерицы, Лепельский р-н</a>
+    <div class="venue">Витебская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.747434,28.310667&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it186">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="186"> Был здесь</label>
+    <p class="name" data-i="186">38. Опса. Усадьба Плятеров<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=55.539089&amp;lon_to=26.825815" onclick="openRoute(event, 55.539089, 26.825815)" title="Проложить маршрут в Яндекс Навигаторе">аг. Опса, Браславский р-н</a>
+    <div class="venue">Витебская область</div>
+    
+    <div class="note">Печать ставят на АЗС — см. «Опса» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~55.539089,26.825815&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it187">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="187"> Был здесь</label>
+    <p class="name" data-i="187">39. Гомель<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.422227&amp;lon_to=31.016877" onclick="openRoute(event, 52.422227, 31.016877)" title="Проложить маршрут в Яндекс Навигаторе">Гомель, дворец Румянцевых-Паскевичей</a>
+    <div class="venue">Гомельская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.422227,31.016877&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it188">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="188"> Был здесь</label>
+    <p class="name" data-i="188">40. Мозырь<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.047479&amp;lon_to=29.267139" onclick="openRoute(event, 52.047479, 29.267139)" title="Проложить маршрут в Яндекс Навигаторе">Мозырь, пл. Ленина</a>
+    <div class="venue">Гомельская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.047479,29.267139&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it189">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="189"> Был здесь</label>
+    <p class="name" data-i="189">41. Туров<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.073299&amp;lon_to=27.723348" onclick="openRoute(event, 52.073299, 27.723348)" title="Проложить маршрут в Яндекс Навигаторе">Туров, Ленинская ул.</a>
+    <div class="venue">Гомельская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.073299,27.723348&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it190">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="190"> Был здесь</label>
+    <p class="name" data-i="190">42. Рогачёв<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.06865&amp;lon_to=30.017061" onclick="openRoute(event, 53.06865, 30.017061)" title="Проложить маршрут в Яндекс Навигаторе">Рогачёв</a>
+    <div class="venue">Гомельская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.06865,30.017061&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it191">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="191"> Был здесь</label>
+    <p class="name" data-i="191">43. Демьянки. Усадьба Герарда<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=52.536532&amp;lon_to=31.474648" onclick="openRoute(event, 52.536532, 31.474648)" title="Проложить маршрут в Яндекс Навигаторе">д. Демьянки, Добрушский р-н</a>
+    <div class="venue">Гомельская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~52.536532,31.474648&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it192">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="192"> Был здесь</label>
+    <p class="name" data-i="192">44. Гродно<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.677498&amp;lon_to=23.823357" onclick="openRoute(event, 53.677498, 23.823357)" title="Проложить маршрут в Яндекс Навигаторе">Гродно, Старый замок</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.677498,23.823357&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it193">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="193"> Был здесь</label>
+    <p class="name" data-i="193">45. Гольшанский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.251667&amp;lon_to=26.020314" onclick="openRoute(event, 54.251667, 26.020314)" title="Проложить маршрут в Яндекс Навигаторе">аг. Гольшаны, Ошмянский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.251667,26.020314&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it194">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="194"> Был здесь</label>
+    <p class="name" data-i="194">46. Кревский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.309431&amp;lon_to=26.2819" onclick="openRoute(event, 54.309431, 26.2819)" title="Проложить маршрут в Яндекс Навигаторе">аг. Крево, Сморгонский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.309431,26.2819&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it195">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="195"> Был здесь</label>
+    <p class="name" data-i="195">47. Лидский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.886918&amp;lon_to=25.302335" onclick="openRoute(event, 53.886918, 25.302335)" title="Проложить маршрут в Яндекс Навигаторе">Лида, Замковая ул., 1</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.886918,25.302335&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it196">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="196"> Был здесь</label>
+    <p class="name" data-i="196">48. Любчанский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.754269&amp;lon_to=26.057138" onclick="openRoute(event, 53.754269, 26.057138)" title="Проложить маршрут в Яндекс Навигаторе">г.п. Любча, Новогрудский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    <div class="note">Печать ставят в Новогрудке — см. «Любчанский замок» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.754269,26.057138&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it197">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="197"> Был здесь</label>
+    <p class="name" data-i="197">49. Мирский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.451194&amp;lon_to=26.473324" onclick="openRoute(event, 53.451194, 26.473324)" title="Проложить маршрут в Яндекс Навигаторе">г.п. Мир, Кореличский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.451194,26.473324&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it198">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="198"> Был здесь</label>
+    <p class="name" data-i="198">50. Новогрудский замок<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.600109&amp;lon_to=25.826564" onclick="openRoute(event, 53.600109, 25.826564)" title="Проложить маршрут в Яндекс Навигаторе">Новогрудок, Замковая гора</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.600109,25.826564&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it199">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="199"> Был здесь</label>
+    <p class="name" data-i="199">51. Гервяты. Троицкий костёл<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.690147&amp;lon_to=26.140207" onclick="openRoute(event, 54.690147, 26.140207)" title="Проложить маршрут в Яндекс Навигаторе">аг. Гервяты, Островецкий р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.690147,26.140207&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it200">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="200"> Был здесь</label>
+    <p class="name" data-i="200">52. Гнезно. Костёл Св. Михаила Архангела<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.122815&amp;lon_to=24.349816" onclick="openRoute(event, 53.122815, 24.349816)" title="Проложить маршрут в Яндекс Навигаторе">д. Гнезно, Волковысский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    <div class="note">Печать ставят в Волковыске — см. «Гнезно» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.122815,24.349816&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it201">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="201"> Был здесь</label>
+    <p class="name" data-i="201">53. Мурованка. Храм Рождества Пресвятой Богородицы<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.697643&amp;lon_to=25.000078" onclick="openRoute(event, 53.697643, 25.000078)" title="Проложить маршрут в Яндекс Навигаторе">д. Мурованка, Щучинский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.697643,25.000078&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it202">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="202"> Был здесь</label>
+    <p class="name" data-i="202">54. Желудок. Усадьба Святополк-Четвертинских<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.600934&amp;lon_to=24.957606" onclick="openRoute(event, 53.600934, 24.957606)" title="Проложить маршрут в Яндекс Навигаторе">г.п. Желудок, Щучинский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.600934,24.957606&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it203">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="203"> Был здесь</label>
+    <p class="name" data-i="203">55. Жемыславль. Усадьба Умястовских<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.132393&amp;lon_to=25.765416" onclick="openRoute(event, 54.132393, 25.765416)" title="Проложить маршрут в Яндекс Навигаторе">аг. Жемыславль, Ивьевский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.132393,25.765416&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it204">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="204"> Был здесь</label>
+    <p class="name" data-i="204">56. Залесье. Усадьба Огинского<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=54.4218&amp;lon_to=26.54183" onclick="openRoute(event, 54.4218, 26.54183)" title="Проложить маршрут в Яндекс Навигаторе">аг. Залесье, Сморгонский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~54.4218,26.54183&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it205">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="205"> Был здесь</label>
+    <p class="name" data-i="205">57. Августовский канал<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.863375&amp;lon_to=23.622282" onclick="openRoute(event, 53.863375, 23.622282)" title="Проложить маршрут в Яндекс Навигаторе">Гродненский р-н, Сопоцкинский с/с</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.863375,23.622282&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it206">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="206"> Был здесь</label>
+    <p class="name" data-i="206">58. Красносельские меловые карьеры<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.234723&amp;lon_to=24.436035" onclick="openRoute(event, 53.234723, 24.436035)" title="Проложить маршрут в Яндекс Навигаторе">г.п. Красносельский, Волковысский р-н</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.234723,24.436035&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it207">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="207"> Был здесь</label>
+    <p class="name" data-i="207">59. Форты Гродненской крепости<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.647854&amp;lon_to=23.854632" onclick="openRoute(event, 53.647854, 23.854632)" title="Проложить маршрут в Яндекс Навигаторе">Гродно, форт №1, ул. Кабяка</a>
+    <div class="venue">Гродненская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.647854,23.854632&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it208">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="208"> Был здесь</label>
+    <p class="name" data-i="208">60. Могилёв<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.89457&amp;lon_to=30.332002" onclick="openRoute(event, 53.89457, 30.332002)" title="Проложить маршрут в Яндекс Навигаторе">Могилёв, Ратуша</a>
+    <div class="venue">Могилёвская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.89457,30.332002&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it209">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="209"> Был здесь</label>
+    <p class="name" data-i="209">61. Бобруйск<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.136943&amp;lon_to=29.24417" onclick="openRoute(event, 53.136943, 29.24417)" title="Проложить маршрут в Яндекс Навигаторе">Бобруйск, Бобруйская крепость</a>
+    <div class="venue">Могилёвская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.136943,29.24417&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it210">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="210"> Был здесь</label>
+    <p class="name" data-i="210">62. Селец. Церковь Св. Онуфрия<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.8831&amp;lon_to=31.775758" onclick="openRoute(event, 53.8831, 31.775758)" title="Проложить маршрут в Яндекс Навигаторе">д. Селец, Мстиславский р-н</a>
+    <div class="venue">Могилёвская область</div>
+    
+    <div class="note">Печать ставят в Мстиславле — см. «Селец» во вкладке «Беларусь»</div>
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.8831,31.775758&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it211">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="211"> Был здесь</label>
+    <p class="name" data-i="211">63. Грудиновка. Усадьба Толстых<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.634158&amp;lon_to=30.472479" onclick="openRoute(event, 53.634158, 30.472479)" title="Проложить маршрут в Яндекс Навигаторе">д. Грудиновка, Быховский р-н</a>
+    <div class="venue">Могилёвская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.634158,30.472479&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it212">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="212"> Был здесь</label>
+    <p class="name" data-i="212">64. Жиличи. Усадьба Булгаков<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.155906&amp;lon_to=29.68967" onclick="openRoute(event, 53.155906, 29.68967)" title="Проложить маршрут в Яндекс Навигаторе">аг. Жиличи, Кировский р-н</a>
+    <div class="venue">Могилёвская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.155906,29.68967&amp;rtt=auto">Маршрут в Яндекс Картах</a>
+    </div><div class="item book" id="it213">
+    <label class="visit"><input type="checkbox" class="vchk" data-i="213"> Был здесь</label>
+    <p class="name" data-i="213">65. Кричев. Дворец Потёмкина<span class="badge book">Место</span></p>
+    <a class="addr" href="yandexnavi://build_route_on_map?lat_to=53.688041&amp;lon_to=31.712533" onclick="openRoute(event, 53.688041, 31.712533)" title="Проложить маршрут в Яндекс Навигаторе">Кричев, Ленинская ул., 59А</a>
+    <div class="venue">Могилёвская область</div>
+    
+    
+    <a class="altweb" href="https://yandex.by/maps/?rtext=~53.688041,31.712533&amp;rtt=auto">Маршрут в Яндекс Картах</a>
     </div></div>
   </aside>
   <div id="mapwrap"><div id="map"></div></div>
@@ -2226,8 +2752,75 @@ const POINTS = [
 ["minsk","Минский международный финансовый центр","Минск, ул. Братская, 9","«Маркофь»",53.864766,27.549497,"Пн-Пт 8:00-22:00, Сб-Вс 9:00-22:00","+375297208383",""],
 ["minsk","Водонапорная башня","Минск, ул. Брилевская, 27","«Бисквит Бисквитыч»",53.872937,27.527983,"9:00-21:00","",""],
 ["minsk","Национальный аэропорт Минск","Минск, ул. Аэровокзальная, 19","Life, 1 этаж",53.889635,28.034794,"","+375 25 909-09-09",""],
-["minsk","Музей пивоварения «Аливария»","Минск, ул. Киселёва, 28","Eclair Delicious",53.914802,27.563583,"Пн-Пт 8:00-22:00, Сб-Вс 9:00-22:00","+375295047436",""]
+["minsk","Музей пивоварения «Аливария»","Минск, ул. Киселёва, 28","Eclair Delicious",53.914802,27.563583,"Пн-Пт 8:00-22:00, Сб-Вс 9:00-22:00","+375295047436",""],
+// ---- Места из книги «Пашпарт вандроўніка» (оглавление, 65 мест) ----
+["book","1. Минск","Минск, Верхний город, пл. Свободы","Минская область",53.904000,27.556420,"","",""],
+["book","2. Борисов","Борисов, центр города","Минская область",54.224067,28.511785,"","",""],
+["book","3. Несвижский замок","Несвиж, Несвижский замок","Минская область",53.222790,26.691811,"","",""],
+["book","4. Будслав. Костёл Успения Пресвятой Девы Марии","аг. Будслав, ул. Красная Площадь, 8","Минская область",54.787018,27.451144,"","",""],
+["book","5. Ивенец. Костёл Св. Михаила Архангела","г.п. Ивенец, ул. Пушкина","Минская область",53.891109,26.737349,"","",""],
+["book","6. Мядель. Костёл Божьей Матери Шкаплерной","Мядель","Минская область",54.870753,26.929990,"","",""],
+["book","7. Вялое. Усадьба Тышкевичей","д. Вялое, Воложинский р-н","Минская область",53.975596,26.689070,"","","Печать ставят в Воложине — см. «Вялое» во вкладке «Беларусь»"],
+["book","8. Прилуки. Дворец Гуттен-Чапских","аг. Прилуки, Минский р-н","Минская область",53.793823,27.454811,"","",""],
+["book","9. Десятники. Кладбище солдат Первой мировой войны","д. Десятники, Воложинский р-н","Минская область",54.168530,26.142876,"","","Печать ставят в Воложине — см. «Десятники» во вкладке «Беларусь»"],
+["book","10. Озеро Нарочь","к.п. Нарочь, Мядельский р-н","Минская область",54.910270,26.706910,"","","Печать ставят в Мяделе — см. «Озеро Нарочь» во вкладке «Беларусь»"],
+["book","11. Мемориальный комплекс «Хатынь»","Логойский р-н, Хатынь","Минская область",54.334567,27.944151,"","",""],
+["book","12. Мемориальный комплекс «Курган Славы»","Смолевичский р-н, трасса Р53","Минская область",54.018931,27.898190,"","",""],
+["book","13. Минский укреплённый район (Линия Сталина)","Минский р-н, около Заславля, трасса Р28","Минская область",54.059381,27.293435,"","",""],
+["book","14. Брест","Брест, Брестская крепость","Брестская область",52.082657,23.655446,"","",""],
+["book","15. Барановичи","Барановичи, пл. Ленина","Брестская область",53.132973,26.017888,"","",""],
+["book","16. Пинск","Пинск, пл. Ленина","Брестская область",52.111058,26.103910,"","",""],
+["book","17. Ружанский замок","Ружаны, ул. Урбановича, 15А","Брестская область",52.860661,24.895943,"","",""],
+["book","18. Коссовский замок","Ивацевичский р-н, у г. Коссово","Брестская область",52.765520,25.121764,"","",""],
+["book","19. Каменец","Каменец, Белая вежа","Брестская область",52.404765,23.819459,"","",""],
+["book","20. Закозель. Часовня-усыпальница Оржешко","д. Закозель, Дрогичинский р-н","Брестская область",52.130072,25.002950,"","",""],
+["book","21. Национальный парк «Беловежская пуща»","аг. Каменюки, Каменецкий р-н","Брестская область",52.559854,23.798043,"","",""],
+["book","22. Гранитный карьер","Микашевичи, Лунинецкий р-н","Брестская область",52.224241,27.426868,"","",""],
+["book","23. Павлиново. Усадьба Бохвицев","д. Павлиново, Барановичский р-н","Брестская область",53.027240,25.819606,"","","Печать ставят в Барановичах — см. «Павлиново» во вкладке «Беларусь»"],
+["book","24. Витебск","Витебск, ул. Суворова","Витебская область",55.195241,30.205609,"","",""],
+["book","25. Орша","Орша, ул. Ленина","Витебская область",54.509220,30.427178,"","",""],
+["book","26. Смолянский замок","аг. Смольяны, Оршанский р-н","Витебская область",54.599280,30.061729,"","","Печать ставят в Орше — см. «Смолянский замок» во вкладке «Беларусь»"],
+["book","27. Мосар. Костёл Св. Анны","аг. Мосар, Глубокский р-н","Витебская область",55.227242,27.465790,"","","Печать ставят в Глубоком — см. «Мосар» во вкладке «Беларусь»"],
+["book","28. Поставы. Костёл Св. Антония Падуанского","Поставы","Витебская область",55.112922,26.839920,"","",""],
+["book","29. Видзы. Костёл Св. Троицы","г.п. Видзы, Браславский р-н","Витебская область",55.396187,26.627637,"","",""],
+["book","30. Лучай. Костёл Св. Тадеуша","д. Лучай, Поставский р-н","Витебская область",55.090215,27.117010,"","","Печать ставят в Поставах — см. «Лучай» во вкладке «Беларусь»"],
+["book","31. Германовичи. Костёл Преображения Господня","аг. Германовичи, Шарковщинский р-н","Витебская область",55.410867,27.727930,"","",""],
+["book","32. Полоцк. Софийский собор","Полоцк, Замковая ул., 1","Витебская область",55.486254,28.758585,"","",""],
+["book","33. Глубокое. Собор Рождества Пресвятой Богородицы","Глубокое","Витебская область",55.139235,27.684579,"","",""],
+["book","34. Сарья. Церковь Успения Пресвятой Богородицы","аг. Сарья, Верхнедвинский р-н","Витебская область",55.911049,27.883465,"","","Печать ставят в Верхнедвинске — см. «Сарья» во вкладке «Беларусь»"],
+["book","35. Национальный парк «Браславские озёра»","Браслав","Витебская область",55.639796,27.032993,"","",""],
+["book","36. Ландшафтный заказник «Ельня»","Миорский р-н, экотропа «Озеравки — Ельня»","Витебская область",55.559556,27.758334,"","","Печать — в Миорах или на кассе экотропы, см. «Ельня» во вкладке «Беларусь»"],
+["book","37. Березинский биосферный заповедник","д. Домжерицы, Лепельский р-н","Витебская область",54.747434,28.310667,"","",""],
+["book","38. Опса. Усадьба Плятеров","аг. Опса, Браславский р-н","Витебская область",55.539089,26.825815,"","","Печать ставят на АЗС — см. «Опса» во вкладке «Беларусь»"],
+["book","39. Гомель","Гомель, дворец Румянцевых-Паскевичей","Гомельская область",52.422227,31.016877,"","",""],
+["book","40. Мозырь","Мозырь, пл. Ленина","Гомельская область",52.047479,29.267139,"","",""],
+["book","41. Туров","Туров, Ленинская ул.","Гомельская область",52.073299,27.723348,"","",""],
+["book","42. Рогачёв","Рогачёв","Гомельская область",53.068650,30.017061,"","",""],
+["book","43. Демьянки. Усадьба Герарда","д. Демьянки, Добрушский р-н","Гомельская область",52.536532,31.474648,"","",""],
+["book","44. Гродно","Гродно, Старый замок","Гродненская область",53.677498,23.823357,"","",""],
+["book","45. Гольшанский замок","аг. Гольшаны, Ошмянский р-н","Гродненская область",54.251667,26.020314,"","",""],
+["book","46. Кревский замок","аг. Крево, Сморгонский р-н","Гродненская область",54.309431,26.281900,"","",""],
+["book","47. Лидский замок","Лида, Замковая ул., 1","Гродненская область",53.886918,25.302335,"","",""],
+["book","48. Любчанский замок","г.п. Любча, Новогрудский р-н","Гродненская область",53.754269,26.057138,"","","Печать ставят в Новогрудке — см. «Любчанский замок» во вкладке «Беларусь»"],
+["book","49. Мирский замок","г.п. Мир, Кореличский р-н","Гродненская область",53.451194,26.473324,"","",""],
+["book","50. Новогрудский замок","Новогрудок, Замковая гора","Гродненская область",53.600109,25.826564,"","",""],
+["book","51. Гервяты. Троицкий костёл","аг. Гервяты, Островецкий р-н","Гродненская область",54.690147,26.140207,"","",""],
+["book","52. Гнезно. Костёл Св. Михаила Архангела","д. Гнезно, Волковысский р-н","Гродненская область",53.122815,24.349816,"","","Печать ставят в Волковыске — см. «Гнезно» во вкладке «Беларусь»"],
+["book","53. Мурованка. Храм Рождества Пресвятой Богородицы","д. Мурованка, Щучинский р-н","Гродненская область",53.697643,25.000078,"","",""],
+["book","54. Желудок. Усадьба Святополк-Четвертинских","г.п. Желудок, Щучинский р-н","Гродненская область",53.600934,24.957606,"","",""],
+["book","55. Жемыславль. Усадьба Умястовских","аг. Жемыславль, Ивьевский р-н","Гродненская область",54.132393,25.765416,"","",""],
+["book","56. Залесье. Усадьба Огинского","аг. Залесье, Сморгонский р-н","Гродненская область",54.421800,26.541830,"","",""],
+["book","57. Августовский канал","Гродненский р-н, Сопоцкинский с/с","Гродненская область",53.863375,23.622282,"","",""],
+["book","58. Красносельские меловые карьеры","г.п. Красносельский, Волковысский р-н","Гродненская область",53.234723,24.436035,"","",""],
+["book","59. Форты Гродненской крепости","Гродно, форт №1, ул. Кабяка","Гродненская область",53.647854,23.854632,"","",""],
+["book","60. Могилёв","Могилёв, Ратуша","Могилёвская область",53.894570,30.332002,"","",""],
+["book","61. Бобруйск","Бобруйск, Бобруйская крепость","Могилёвская область",53.136943,29.244170,"","",""],
+["book","62. Селец. Церковь Св. Онуфрия","д. Селец, Мстиславский р-н","Могилёвская область",53.883100,31.775758,"","","Печать ставят в Мстиславле — см. «Селец» во вкладке «Беларусь»"],
+["book","63. Грудиновка. Усадьба Толстых","д. Грудиновка, Быховский р-н","Могилёвская область",53.634158,30.472479,"","",""],
+["book","64. Жиличи. Усадьба Булгаков","аг. Жиличи, Кировский р-н","Могилёвская область",53.155906,29.689670,"","",""],
+["book","65. Кричев. Дворец Потёмкина","Кричев, Ленинская ул., 59А","Могилёвская область",53.688041,31.712533,"","",""]
 ];
+const GROUP_NAME = { by: "Беларусь", minsk: "Минск", book: "Место" };
 
 const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 const naviUrl = (lat, lon) => `yandexnavi://build_route_on_map?lat_to=${lat}&lon_to=${lon}`;
@@ -2261,7 +2854,7 @@ function details(p, inPopup) {
   const [g, name, addr, venue, lat, lon, hours, phone, note] = p;
   return `
     <label class="visit"><input type="checkbox" class="vchk" data-i="${p.idx}"${isVisited(p) ? " checked" : ""}> Был здесь</label>
-    <p class="name"${inPopup ? "" : ` data-i="${p.idx}"`}>${esc(name)}<span class="badge ${g}">${g === "minsk" ? "Минск" : "Беларусь"}</span></p>
+    <p class="name"${inPopup ? "" : ` data-i="${p.idx}"`}>${esc(name)}<span class="badge ${g}">${GROUP_NAME[g]}</span></p>
     <a class="addr" href="${naviUrl(lat, lon)}" onclick="openRoute(event, ${lat}, ${lon})" title="Проложить маршрут в Яндекс Навигаторе">${esc(addr)}</a>
     ${venue ? `<div class="venue">${esc(venue)}</div>` : ""}
     ${hours || phone ? `<div class="meta">${hours ? "🕒 " + esc(hours) : ""}${hours && phone ? "<br>" : ""}${phone ? "☎ " + telLinks(phone) : ""}</div>` : ""}
@@ -2275,7 +2868,7 @@ POINTS.forEach((p, i) => p.idx = i);
 // ---------- Карта (если не загрузится, список всё равно работает) ----------
 let map = null, cluster = null, markers = [];
 const makeIcon = p => L.divIcon({
-  className: "", html: `<div class="pin ${isVisited(p) ? "done" : p[0]}">${isVisited(p) ? "<span>✓</span>" : ""}</div>`,
+  className: "", html: `<div class="pin ${isVisited(p) ? "done" : p[0]}">${isVisited(p) ? "<span>✓</span>" : p[0] === "book" ? `<span>${parseInt(p[1], 10)}</span>` : ""}</div>`,
   iconSize: [24, 24], iconAnchor: [12, 24], popupAnchor: [0, -22]
 });
 function mapFailed(reason) {
@@ -2330,8 +2923,8 @@ function updateProgress() {
   const inGroup = g => POINTS.filter(p => g === "all" || p[0] === g);
   const done = g => inGroup(g).filter(isVisited).length;
   document.getElementById("progress").innerHTML =
-    `Собрано: <b>${done("all")}</b> из ${POINTS.length}` +
-    `<small>Беларусь ${done("by")}/${inGroup("by").length} · Минск ${done("minsk")}/${inGroup("minsk").length}</small>`;
+    `Печати: <b>${done("by") + done("minsk")}</b> из ${inGroup("by").length + inGroup("minsk").length}` +
+    `<small>Беларусь ${done("by")}/${inGroup("by").length} · Минск ${done("minsk")}/${inGroup("minsk").length} · Места из книги ${done("book")}/${inGroup("book").length}</small>`;
 }
 
 function render(keepView) {
